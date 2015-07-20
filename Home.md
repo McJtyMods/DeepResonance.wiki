@@ -14,7 +14,7 @@ This mod will add two types of worldgen:
 
 ### Pollution:
 
-If you generate power from unpure crystals (more on this later) you will have a chance of polluting the environment. Depending on how long this goes on, how powerful the crystal is and how many crystals you have this can affect a larger or smaller area. It is important to try to make your crystals as pure as you can. After an area is polluted and no new pollution is generated it will slowly start 'cleaning up' again after some time. In a strongly polluted area all living things will die (plants + animals) and you will get various effects like poison, hunger, ...
+If you generate power from impure crystals (more on this later) you will have a chance of polluting the environment. Depending on how long this goes on, how powerful the crystal is and how many crystals you have this can affect a larger or smaller area. It is important to try to make your crystals as pure as you can. After an area is polluted and no new pollution is generated it will slowly start 'cleaning up' again after some time. In a strongly polluted area all living things will die (plants + animals) and you will get various effects like poison, hunger, ...
 
 ### Resonating Crystal Liquid:
 
