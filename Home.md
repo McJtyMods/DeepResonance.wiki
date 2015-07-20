@@ -4,7 +4,7 @@ This wiki is about the Deep Resonance power generation mod for Minecraft 1.7.10.
 
 ## Current plans
 
-Here is a description of the current plans for this mod. The basic idea is that you find Resonating Crystal Ore in the world and use the machines implemented in this mod to generate crystals from that. These crystals can then be used to geenrate power.
+Here is a description of the current plans for this mod. The basic idea is that you find Resonating Crystal Ore in the world and use the machines implemented in this mod to generate crystals from that. These crystals can then be used to generate power.
 
 ### Worldgen:
 
