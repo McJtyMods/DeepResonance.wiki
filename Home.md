@@ -26,7 +26,7 @@ This most important feature of this mod is the Resonating Crystal Liquid (RCL in
 * Lasting time: this factor controls how long this crystal will be able to generate power. You can again change this by infusing the liquid with various materials.
 * Crystallizing time: it takes a while to crystallize the liquid into crystals. This factor can reduce that time and is again influenced by infusing various materials.
 
-Because regular fluid tanks have no idea on the specific attributes that RCL has Deep Resonance provides its own tank. This will be a multiblock that supports all liquids but has specific support for RCL by 'mixing' the attributes. For example, if you have a thank containing 1000mB of 70% pure liquid and you add another 1000mB of 90% pure liquid you will end up with 2000 mB of 80% pure liquid. The same for the other attributes of a liquid.
+Because regular fluid tanks have no idea on the specific attributes that RCL has Deep Resonance provides its own tank. This will be a multiblock that supports all liquids but has specific support for RCL by 'mixing' the attributes. For example, if you have a tank containing 1000mB of 70% pure liquid and you add another 1000mB of 90% pure liquid you will end up with 2000 mB of 80% pure liquid. The same for the other attributes of a liquid.
 
 This tank is the basis for most of the machines in this mod. It will be possible to use a single tank and attach all machines to that for a single multiblock but it will probably be more efficient to make multiple tanks so that you can have better control of the quality of each tank contents while it is being processed by the respective machines.
 
