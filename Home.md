@@ -9,7 +9,7 @@ Here is a description of the current plans for this mod. The basic idea is that 
 ### Worldgen:
 
 This mod will add two types of worldgen:  
- **1.** Resonating Crystal ore. At redstone level and slightly more common then diamond (but not much).  
+ **1.** Resonating Crystal ore. At redstone level and slightly more common than diamond (but not much).  
  **2.** Almost nearly empty and not very pure crystals in caves. These are rare.
 
 ### Pollution:
