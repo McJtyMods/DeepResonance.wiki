@@ -32,6 +32,10 @@ This tank is the basis for most of the machines in this mod. It will be possible
 
 This mod will also provide fluid pipes which also support the RCL attributes and special valves which will allow you to extract RCL with specific attributes (for example to extract RCL with purity above 80%).
 
+### Crystals:
+
+The crystals are dangerous. Protect them from explosions (creeper or whatever) because if an explosion occurs near them there is a chance they explode too. And the power of this explosion will depend on the power that is in the crystal.
+
 ### Smelter
 
 The smelter needs two tanks. One filled with lava below it and another one filled with RCL above it. It will melt the Resonating Crystal Ore and insert the produced RCL in the tank above it. This smelter gives the best result if the lava tank is exactly filled at 50%:
@@ -53,3 +57,27 @@ The infuser is a machine that is connected to a tank and will slowly inject vari
 * Crystallizing time
 * Purity: the only way to get a RCL liquid to 100% purity is with this infuser
 
+Here is a preliminary table of some vanilla items that can affect the attributes of RCL (- is bad, + is good):
+* Nether stars: ++++ RF/t, +++ lasting time, - crystal time, -- purity
+* Ender pearls: + lasting time, - crystal time, ++ purity
+* Diamond: ++ purity
+* Emerald: - lasting time, + crystal time, + purity
+* Redstone: ++ RF/t
+* Nether quartz: + lasting time, ++ crystal time, - purity
+* Glowstone: + RF/t, + lasting time, - crystal time
+* Gunpower: +++ RF/t, - lasting time, -- purity
+* Lapis: - RF/t, ++ lasting time, -- crystal time
+* Gold: - RF/t, + lasting time, + purity
+* Endstone: + lasting time
+
+### Crystallizer
+
+The crystallizer takes RCL and slowly crystallize it into the final end product: a crystal. This machine needs a tank below it and will produce the crystals on top of it.
+
+### Powergenerator
+
+The actual powergenerator is a multiblock with a power bank and a beam receptor on top. The crystals will be placed on pedestals near it. When it works a beam of power will shot out from the crystal towards the beam receptor. Depending on the size of the generator multiblock more crystals can be supported.
+
+### Numbers
+
+One crystal will need 32 ores to generate. One crystal will melt into 100mB of RCL.
