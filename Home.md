@@ -66,6 +66,7 @@ Here is a preliminary table of some vanilla items that can affect the attributes
 * Nether quartz: + lasting time, ++ crystal time, - purity
 * Glowstone: + RF/t, + lasting time, - crystal time
 * Gunpower: +++ RF/t, - lasting time, -- purity
+* Blaze rod: ++ RF/t, - purity
 * Lapis: - RF/t, ++ lasting time, -- crystal time
 * Gold: - RF/t, + lasting time, + purity
 * Endstone: + lasting time
