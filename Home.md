@@ -28,4 +28,28 @@ This most important feature of this mod is the Resonating Crystal Liquid (RCL in
 
 Because regular fluid tanks have no idea on the specific attributes that RCL has Deep Resonance provides its own tank. This will be a multiblock that supports all liquids but has specific support for RCL by 'mixing' the attributes. For example, if you have a thank containing 1000mB of 70% pure liquid and you add another 1000mB of 90% pure liquid you will end up with 2000 mB of 80% pure liquid. The same for the other attributes of a liquid.
 
-This mod will also provide fluid pipes which also support the RCL attributes.
+This tank is the basis for most of the machines in this mod. It will be possible to use a single tank and attach all machines to that for a single multiblock but it will probably be more efficient to make multiple tanks so that you can have better control of the quality of each tank contents while it is being processed by the respective machines.
+
+This mod will also provide fluid pipes which also support the RCL attributes and special valves which will allow you to extract RCL with specific attributes (for example to extract RCL with purity above 80%).
+
+### Smelter
+
+The smelter needs two tanks. One filled with lava below it and another one filled with RCL above it. It will melt the Resonating Crystal Ore and insert the produced RCL in the tank above it. This smelter gives the best result if the lava tank is exactly filled at 50%:
+* Below 25% lava: nothing happens. No ores are melted.
+* Below 50% lava: RCL of purity 50% is produced but slower then at 50% lava. The quality will also be slightly reduced.
+* 50% lava: RCL of purity 50% and best quality is produced at max speed.
+* Above 50% lava: RCL of less purity and quality is produced at higher speed.
+* Above 75% lava: all ores are wasted. No RCL is produced.
+
+### Filter
+
+The filter is a machine that purifies RCL. Note that it can never purify above 85% due to limitations in the purification process. As input it needs filter material which is created out of gravel and charcoal/coal. When this material is 'used up' it will be ejected in an adjacent inventory as some poisonous waste product. The filter takes liquid from above and will eject it below. You can attach a filter to a single tank (with fluid pipes) which will make it filter the RCL in place.
+
+### Infuser
+
+The infuser is a machine that is connected to a tank and will slowly inject various materials into the RCL to give it various new attributes. The attributes that can be influenced this way are:
+* RF/t
+* Lasting time
+* Crystallizing time
+* Purity: the only way to get a RCL liquid to 100% purity is with this infuser
+
