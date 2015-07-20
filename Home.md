@@ -47,11 +47,11 @@ The smelter needs two tanks. One filled with lava below it and another one fille
 
 ### Filter
 
-The filter is a machine that purifies RCL. Note that it can never purify above 85% due to limitations in the purification process. As input it needs filter material which is created out of gravel and charcoal/coal. When this material is 'used up' it will be ejected in an adjacent inventory as some poisonous waste product. The filter takes liquid from above and will eject it below. You can attach a filter to a single tank (with fluid pipes) which will make it filter the RCL in place.
+The filter is an optional machine that purifies RCL. Note that it can never purify above 85% due to limitations in the purification process. As input it needs filter material which is created out of gravel and charcoal/coal. When this material is 'used up' it will be ejected in an adjacent inventory as some poisonous waste product. The filter takes liquid from above and will eject it below. You can attach a filter to a single tank (with fluid pipes) which will make it filter the RCL in place.
 
 ### Infuser
 
-The infuser is a machine that is connected to a tank and will slowly inject various materials into the RCL to give it various new attributes. The attributes that can be influenced this way are:
+The infuser is an optional machine that is connected to a tank and will slowly inject various materials into the RCL to give it various new attributes. The attributes that can be influenced this way are:
 * RF/t
 * Lasting time
 * Crystallizing time
@@ -72,7 +72,7 @@ Here is a preliminary table of some vanilla items that can affect the attributes
 
 ### Crystallizer
 
-The crystallizer takes RCL and slowly crystallize it into the final end product: a crystal. This machine needs a tank below it and will produce the crystals on top of it.
+The crystallizer is a required machine that takes RCL and slowly crystallize it into the final end product: a crystal. This machine needs a tank below it and will produce the crystals on top of it.
 
 ### Powergenerator
 
