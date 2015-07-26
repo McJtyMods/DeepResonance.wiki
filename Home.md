@@ -81,4 +81,4 @@ The actual powergenerator is a multiblock with a power bank and a beam receptor 
 
 ### Numbers
 
-One crystal will need 32 ores to generate. One crystal will melt into 100mB of RCL.
+One crystal will need 32 ores to generate. One ore will melt into 100mB of RCL.
