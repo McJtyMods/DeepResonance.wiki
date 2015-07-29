@@ -79,6 +79,21 @@ The crystallizer is a required machine that takes RCL and slowly crystallize it 
 
 The actual powergenerator is a multiblock with a power bank and a beam receptor on top. The crystals will be placed on pedestals near it. When it works a beam of power will shot out from the crystal towards the beam receptor. Depending on the size of the generator multiblock more crystals can be supported.
 
+### Polution
+
+The polution is a kind of radiation that emits while crystals are generating power. The amount of radiation depends both on the purity as well as the power that the crystal has. A really powerful crystal that is very unpure will be able to affect a large area with radiation. The only way to completely eliminate radiation is with 100% pure crystals.
+
+Polution effects will be (in this order of severity):
+* hunger
+* poison
+* wither
+
+In addition at regular intervals Deep Resonance will kill all plant life and animals in a certain area in the affect radius of the generator. Possibly destroying farmland as well as replacing dirt with 'polluted dirt'.
+
+There will be a block that can shield against this radiation but for this to be effective the generator has to be 100% shielded.
+
+If no power is being generated radiation levels will slowly go down again. Purifying machines will be added (very expensive) to help speed up this process as by default it can take a long time.
+
 ### Numbers
 
 One crystal will need 32 ores to generate. One ore will melt into 100mB of RCL.
