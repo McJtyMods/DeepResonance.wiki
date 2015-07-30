@@ -16,6 +16,19 @@ This mod will add two types of worldgen:
 
 If you generate power from impure crystals (more on this later) you will have a chance of polluting the environment. Depending on how long this goes on, how powerful the crystal is and how many crystals you have this can affect a larger or smaller area. It is important to try to make your crystals as pure as you can. After an area is polluted and no new pollution is generated it will slowly start 'cleaning up' again after some time. In a strongly polluted area all living things will die (plants + animals) and you will get various effects like poison, hunger, ...
 
+The polution is a kind of radiation that emits while crystals are generating power. The amount of radiation depends both on the purity as well as the power that the crystal has. A really powerful crystal that is very unpure will be able to affect a large area with radiation. The only way to completely eliminate radiation is with 100% pure crystals.
+
+Polution effects will be (in this order of severity):
+* hunger
+* poison
+* wither
+
+In addition at regular intervals Deep Resonance will kill all plant life and animals in a certain area in the affect radius of the generator. Possibly destroying farmland as well as replacing dirt with 'polluted dirt'.
+
+There will be a block that can shield against this radiation but for this to be effective the generator has to be 100% shielded.
+
+If no power is being generated radiation levels will slowly go down again. Purifying machines will be added (very expensive) to help speed up this process as by default it can take a long time.
+
 ### Resonating Crystal Liquid:
 
 This most important feature of this mod is the Resonating Crystal Liquid (RCL in short). You will generate this liquid from the ore and then refine, infuse and crystallize it using various machines provided in this mod. This liquid has several attributes:
@@ -79,20 +92,16 @@ The crystallizer is a required machine that takes RCL and slowly crystallize it 
 
 The actual powergenerator is a multiblock with a power bank and a beam receptor on top. The crystals will be placed on pedestals near it. When it works a beam of power will shot out from the crystal towards the beam receptor. Depending on the size of the generator multiblock more crystals can be supported.
 
-### Polution
+### Different difficulty stages of this mod:
 
-The polution is a kind of radiation that emits while crystals are generating power. The amount of radiation depends both on the purity as well as the power that the crystal has. A really powerful crystal that is very unpure will be able to affect a large area with radiation. The only way to completely eliminate radiation is with 100% pure crystals.
+Regarding difficulty. I see four stages that my mod can be used:
 
-Polution effects will be (in this order of severity):
-* hunger
-* poison
-* wither
+* **Easy mode:** In early game you can easily get a relatively small powergen going with minimal machines. The crystals will not be pure but since they don't generate a lot of power this will not be a big problem. The polution will be restricted to a small area. Additionally I plan to add ways to reduce the effects of radiation that will be effective for these low levels only (so you cannot use these techniques for higher levels of polution).
+* **Moderate mode:** In this mode you will generate good amounts of power with almost no polution. In this mode the polution will be low enough that you can endure it or you can build a shielded room around it to contain it.
+* **Harder mode:** In this mode your crystals will be 100% pure so you'll have no polution. Making crystals 100% pure requires additional steps however. The normal purification multiblock cannot get crystals up to this level.
+* **Extreme mode:** For really high power generation you'll have to go to this mode. In this mode you will overgenerate power from your crystals. That means that even with 100% pure crystals you will still get polution since you're asking more from them then is normal. This kind of usage will generate massive amounts of polution so shielding is essential. Even a small breach can cause major issues and having a crystal exploding at this stage is most likely going to result in a crater where your base was before.
 
-In addition at regular intervals Deep Resonance will kill all plant life and animals in a certain area in the affect radius of the generator. Possibly destroying farmland as well as replacing dirt with 'polluted dirt'.
-
-There will be a block that can shield against this radiation but for this to be effective the generator has to be 100% shielded.
-
-If no power is being generated radiation levels will slowly go down again. Purifying machines will be added (very expensive) to help speed up this process as by default it can take a long time.
+So I think that with this my mod will cater for all kinds of uses.
 
 ### Numbers
 
