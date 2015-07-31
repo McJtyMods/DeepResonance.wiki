@@ -7,3 +7,11 @@ Deep Resonance is a mod about RF power generation. It allows for relatively easy
 ### Contents
 
 * [[Design document]]: how this mod will work. Thoughts and considerations.
+* [[Modpack Policy|Deep Resonance Modpack Policy]]
+* [[Changelog|Deep Resonance Changelog]]
+* [[Support|Support Me]]
+
+### Downloads
+**CurseForge**: Click [here](http://minecraft.curseforge.com/mc-mods/233398-deep-resonance/files) to download Deep Resonance from CurseForge. This is the recommended way of downloading Deep Resonance.
+
+**McJtyLib**: You also need the McJtyLib dependency from [here](http://minecraft.curseforge.com/mc-mods/233105-mcjtylib/files).
