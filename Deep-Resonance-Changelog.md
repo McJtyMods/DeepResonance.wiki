@@ -1,4 +1,4 @@
-# 0.1.0:
+### 0.1.0:
 
 * First release. This version is only about oregen. Both for the resonating ore as well as the crystals. Nothing else can be done with this mod. As such this mod is not useful unless you want to make a new world that already contains the ores for later.
 * Deep Resonance also requires McJtyLib 1.1.0 (this implies that if you have RFTools and wants to add Deep Resonance you must upgrade RFTools to 3.21).
