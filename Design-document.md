@@ -104,3 +104,9 @@ So I think that with this my mod will cater for all kinds of uses.
 ### Numbers
 
 One crystal will need 32 ores to generate. One ore will melt into 100mB of RCL.
+
+An average naturally spawned crystal will produce 38 RF/tick and have a total power production of about 350000 RF.
+
+The best naturally spawned crystal that is possible produces 104 RF/tick and has a total power production of 1560000 RF.
+
+The best (not overcharged) crystal possible has 20000 RF/tick and a total power production of 500000000 RF.
