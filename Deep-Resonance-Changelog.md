@@ -7,6 +7,7 @@
 * Implemented a radiation meter. This is capped to radiation of strength 200000 which you will normally never encounter with the crystals you can get right now.
 * Implemented the generator multiblock. This multiblock needs one or more generators, one energy collector (only one will work correctly, in the future it will be made sure that you can only use one), and one generator controller to turn the generator on (with redstone). A generator block can handle up to two crystals as well as up to 10000RF/tick. For more crytals you need more generators.
 * Internally Elec332 did a lot of work on the fluid system and the smelter. Since this is not ready yet these blocks have not been enabled. That's for a future release.
+* 'nanakisan' contributed a better looking crystal model.
 
 ### 0.1.0:
 
