@@ -1,4 +1,6 @@
 ### 0.2.0:
+* Needs McJtyLib 1.3.0.
+* Needs ElecCore 1.4.130.
 * The first usable release of Deep Resonance. In this version the powergen works but you can only use naturally spawned crystals since it is not yet possible to make your own crystals. So do not expect a lot of power with this right now (about 104 RF/tick maximum with a naturally spawned crystal).
 * **Warning:** all powergen, radiation, and explosion strength values in this version of Deep Resonance are not guaranteed to remain as they are now. This is still work in progress and things may be rebalanced in various directions.
 * Note that if you had crystals of DR 0.1.0 then these will be upgraded because I made the power level too small. This is done automatically for all crystals that are on the ground. If you have a mined crystal in a chest then putting it down will upgrade it.
