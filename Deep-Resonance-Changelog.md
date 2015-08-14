@@ -1,3 +1,11 @@
+### 0.2.0:
+* The first usable release of Deep Resonance. In this version the powergen works but you can only use naturally spawned crystals since it is not yet possible to make your own crystals.
+* Crystals explode (violently) when another explosion triggers near them. This depends on the strength and power of a crystal. Naturally spawned crystals are not as bad.
+* Exploding crytals as well as generating power from dirty crystals (which includes the naturally spawned crystals) will generate radiation. This radiation will cause various bad effects like hunger, poison and so on. The radiation of natural crystals is limited in radius and strength. There are no ways yet to counter this radiation.
+* Implemented a radiation meter. This is capped to radiation of strength 200000 which you will normally never encounter with the crystals you can get right now.
+* Implemented the generator multiblock. This multiblock needs one or more generators, one energy collector (only one will work correctly, in the future it will be made sure that you can only use one), and one generator controller to turn the generator on (with redstone). A generator block can handle up to two crystals as well as up to 10000RF/tick. For more crytals you need more generators.
+* Internally Elec332 did a lot of work on the fluid system and the smelter. Since this is not ready yet these blocks have not been enabled. That's for a future release.
+
 ### 0.1.0:
 
 * First release. This version is only about oregen. Both for the resonating ore as well as the crystals. Nothing else can be done with this mod. As such this mod is not useful unless you want to make a new world that already contains the ores for later.
