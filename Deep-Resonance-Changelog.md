@@ -1,5 +1,7 @@
 ### 0.2.0:
 * The first usable release of Deep Resonance. In this version the powergen works but you can only use naturally spawned crystals since it is not yet possible to make your own crystals. So do not expect a lot of power with this right now (about 104 RF/tick maximum with a naturally spawned crystal).
+* **Warning:** all powergen, radiation, and explosion strength values in this version of Deep Resonance are not guaranteed to remain as they are now. This is still work in progress and things may be rebalanced in various directions.
+* Note that if you had crystals of DR 0.1.0 then these will be upgraded because I made the power level too small. This is done automatically for all crystals that are on the ground. If you have a mined crystal in a chest then putting it down will upgrade it.
 * Crystals explode (violently) when another explosion triggers near them. This depends on the strength and power of a crystal. Naturally spawned crystals are not as bad.
 * Exploding crytals as well as generating power from dirty crystals (which includes the naturally spawned crystals) will generate radiation. This radiation will cause various bad effects like hunger, poison and so on. The radiation of natural crystals is limited in radius and strength. There are no ways yet to counter this radiation. Turning off a generator will slowly remove the radiation (can take a while).
 * Implemented a radiation meter. This is capped to radiation of strength 200000 which you will normally never encounter with the crystals you can get right now.
