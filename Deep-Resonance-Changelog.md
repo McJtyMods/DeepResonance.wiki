@@ -1,3 +1,6 @@
+### 0.2.1:
+* Fixed a compatibility issue with WAILA.
+
 ### 0.2.0:
 * Needs McJtyLib 1.3.0.
 * Needs ElecCore 1.4.130.
