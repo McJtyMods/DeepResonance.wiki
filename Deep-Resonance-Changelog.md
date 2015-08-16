@@ -1,3 +1,6 @@
+### 0.2.2:
+* Fixed a dependency on a version of ElecCore that hasn't been released yet.
+
 ### 0.2.1:
 * Fixed a compatibility issue with WAILA.
 
