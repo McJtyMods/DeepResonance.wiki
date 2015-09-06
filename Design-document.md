@@ -51,8 +51,8 @@ The crystals are dangerous. Protect them from explosions (creeper or whatever) b
 
 The smelter needs two tanks. One filled with lava below it and another one filled with RCL above it. It will melt the Resonating Crystal Ore and insert the produced RCL in the tank above it. This smelter gives the best result if the lava tank is exactly filled at 50%:
 * Below 25% lava: nothing happens. No ores are melted.
-* Below 50% lava: RCL of purity 50% is produced but slower then at 50% lava. The quality will also be slightly reduced.
-* 50% lava: RCL of purity 50% and best quality is produced at max speed.
+* Below 50% lava: RCL of purity 10% is produced but slower then at 50% lava. The quality will also be slightly reduced.
+* 50% lava: RCL of purity 10% and best quality is produced at max speed.
 * Above 50% lava: RCL of less purity and quality is produced at higher speed.
 * Above 75% lava: all ores are wasted. No RCL is produced.
 
