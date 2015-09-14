@@ -33,7 +33,7 @@ This most important feature of this mod is the Resonating Crystal Liquid (RCL in
 
 * Quality: this basic attribute of a liquid controls the quality and is determined at the time the liquid is generated. A low quality liquid can never be purified or enhanced beyond various levels.
 * Purity: the purity of a liquid is an important attribute which controls how much pollution a crystal made from this liquid will add to the world.
-* Power: the power factor controls how much RF/t can be generated from a crystal made from this liquid. You can change this by infusing the liquid with various materials.
+* Strength: the strength factor controls how much RF/t can be generated from a crystal made from this liquid. You can change this by infusing the liquid with various materials.
 * Lasting time: this factor controls how long this crystal will be able to generate power. You can again change this by infusing the liquid with various materials.
 * Crystallizing time: it takes a while to crystallize the liquid into crystals. This factor can reduce that time and is again influenced by infusing various materials.
 
