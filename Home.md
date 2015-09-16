@@ -1,6 +1,6 @@
 # Deep Resonance
 
-Deep Resonance is a mod about RF power generation. It allows for relatively easy early game power as well as highly advanced and complicated end game power suitable for powering lots of stuff. The mod right now is not in a usable state. It is already made available so that people can get the oregen for their worlds. That's the only thing the current release does: add oregen for the resonating ore as well as the crystals.
+Deep Resonance is a mod about RF power generation. It allows for relatively easy early game power as well as highly advanced and complicated end game power suitable for powering lots of stuff. Version 0.3.0 of the mod is usable but still beta.
 
 ![](http://i.imgur.com/gyYcPzA.png)
 ![](http://i.imgur.com/fGcWrQR.png)
@@ -10,6 +10,7 @@ Deep Resonance is a mod about RF power generation. It allows for relatively easy
 * [[Design document]]: how this mod will work. Thoughts and considerations.
 * [[Modpack Policy|Deep Resonance Modpack Policy]]
 * [[Changelog|Deep Resonance Changelog]]
+* [[Todo|Deep Resonance Todo]]
 * [[Support|Support Me]]
 
 ### Downloads
