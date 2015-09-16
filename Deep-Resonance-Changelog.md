@@ -1,3 +1,19 @@
+### 0.3.0:
+* Radiation and pollution work now. An exploding crystal and a working generator will (depending on power and purity of the crystal) generation polution in a certain area:
+    * You can make a radiation monitor item to show how much radiation is in the area.
+    * You can use obsidian, lead, dense obsidian or dense glass blocks (the last two from Deep Resonance itself) to shield from radiation. Multiple layers of this material shields more radiation.
+    * Removing the source of radiation will not immediatelly remove the radiation. This needs time.
+    * Big radiation effects can cause random destruction events to occur like things going on fire, random damage to living entities, leaf blocks being destroyed, dirt/farmland being replaced with poisoned dirt, ...
+* Tanks work. These are multiblock structures that can accept any kind of liquid.
+    * For RCL (the liquid of this mod) they will also correctly merge the characteristics of the liquid. i.e. mixing a 10% pure liquid with a 20% pure liquid will result in a 15% pure liquid.
+    * Tanks support a comparator that indicates the relative amount of liquid in the tank. This is important because the smelter works best with a 40-60% filled lava tank below it.
+* Many fixes on the generator. Breaking blocks works correctly (generator will shut down and restart if possible).
+* Slightly increased chances of crystal spawning.
+* Implemented the smelter. Put a lava tank (preferablly filled with 40-60% lava) below it and an empty tank above it. Then put resontating ore in the smelter and give it power.
+* Implemented the purifier. Put an RCL tank on top, filter material inside the machine and then another RCL tank below it. The RCL from the top tank will be purified (25% extra purity) and merged in the tank below. The spent filter material will be ejected in an adjacent inventory. Note that the purifier cannot go beyond 85% purity. The enhancer (not implemented yet) will be able to give you more purity.
+* Implemented the crystalizer. Put an RCL tank below it and it will slow generate a crystal. It also needs power.
+* Tons of other fixes and improvements.
+
 ### 0.2.2:
 * Fixed a dependency on a version of ElecCore that hasn't been released yet.
 
