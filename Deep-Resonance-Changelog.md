@@ -9,7 +9,7 @@
 * A depleted crystal now gets a white texture.
 * Reduced the default maximum radiation radius a bit.
 * It is now possible to disable the explosions in the config.
-* Elec332 implemented a radiation suit. The amount of protection you get depends on how many suit pieces you have on you. Fully equipped you get about 95% protection (by default, this is configurable).
+* Elec332 implemented a radiation suit. The amount of protection you get depends on how many suit pieces you have on you. Fully equipped you get about 95% protection (by default, this is configurable). Note that the texture on this suit is probably the ugliest ever. This is work in progress :-)
 * Elec332 did several stability fixes on the multiblock tanks. They are hopefully fully ok now.
 
 ### 0.3.0:
