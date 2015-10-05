@@ -1,3 +1,17 @@
+### 0.4.0:
+* Bug fix with waila compatibility in combination with Deep Resonance. This means Deep Resonance will now require McJtyLib 1.6.0.
+* New Pedestal block that can help with automating the placement and removal of crystals for a nearby generator. It allows you to pipe in crystals and the pedestal will automatically place the crystal in front of it if there is room. If the crystal in front of the pedestal is depleted then it will be removed and put in an adjacent inventory. If no such inventory exists then the depleted crystals will be ejected in the world.
+* New Valve block that can selectively let through crystal liquid if it satisfies certain conditions (based on purity, strength, and efficiency). The valve will take liquid from the tank above it and (if possible) transfer it to a tank below. Using this block it is possible to have a purification system that can purify up to 85% purity with only a single purifier.
+* Energy collector renderier should now flicker slightly less.
+* Avoid ownership saving of resonating crystals. This is a feature of McJtyLib but resonating crystals don't need ownership.
+* Fixed a bug where the smelter would work even without RF energy.
+* Make sure one crystal can only be 'managed' by one generator.
+* A depleted crystal now gets a white texture.
+* Reduced the default maximum radiation radius a bit.
+* It is now possible to disable the explosions in the config.
+* Elec332 implemented a radiation suit.
+* Elec332 did several stability fixes on the multiblock tanks. They are hopefully fully ok now.
+
 ### 0.3.0:
 * Radiation and pollution work now. An exploding crystal and a working generator will (depending on power and purity of the crystal) generation polution in a certain area:
     * You can make a radiation monitor item to show how much radiation is in the area.
