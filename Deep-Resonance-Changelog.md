@@ -1,3 +1,9 @@
+### 0.5.0:
+* Depends on McJtyLib 1.6.1 for better block ownership control.
+* Tanks should be more stable now (thanks to Elec332 for working on this).
+* Russian translation by Anton.
+* Improved item textures for armor pieces so you can now actually see what is what.
+
 ### 0.4.0:
 * Bug fix with waila compatibility in combination with Deep Resonance. This means Deep Resonance will now require McJtyLib 1.6.0.
 * New Pedestal block that can help with automating the placement and removal of crystals for a nearby generator. It allows you to pipe in crystals and the pedestal will automatically place the crystal in front of it if there is room. If the crystal in front of the pedestal is depleted then it will be removed and put in an adjacent inventory. If no such inventory exists then the depleted crystals will be ejected in the world.
