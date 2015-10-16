@@ -2,6 +2,9 @@
 * Depends on McJtyLib 1.6.1 for better block ownership control.
 * Tanks should be more stable now (thanks to Elec332 for working on this).
 * Russian translation by Anton.
+* It was not possible to automatically extract the crystals from the crystalizer.
+* Fixed a bug where the purifier would keep on purifying even if no liquid was in the tank.
+* Fixed TESR's so that chests stop flickering.
 * Improved item textures for armor pieces so you can now actually see what is what.
 
 ### 0.4.0:
