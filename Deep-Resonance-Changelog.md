@@ -1,3 +1,11 @@
+### 1.0.0:
+* Depends on McJtyLib 1.7.0
+* Fixed possible client syncing issues when DR was used in combination with RFTools
+* Fixed many rendering and flickering issues
+* Doubled the default amount of liquid that one filter item can filter because it was really using a lot of materials now. Delete the config to get the new value
+* Fixed the tanks not giving the right info (for the RFTools liquid monitor for example)
+* ![](http://i.imgur.com/r0WFPm5.png)
+
 ### 0.5.0:
 * Depends on McJtyLib 1.6.1 for better block ownership control.
 * Tanks should be more stable now (thanks to Elec332 for working on this).
