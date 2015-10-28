@@ -57,4 +57,10 @@ Note! Keep the spent crystals. These will become important later!
 
 ## Generator
 
-The Energy Collector (12) will collect
+The Energy Collector (12) will collect energy from all nearby crystals. This is visualized as a strong beam of light (laser) connecting every crystal with the collector. The Energy Collector needs to be placed on top of a Generator (13). One generator block can handle up to two crystals and can handle maximum 10000 RF/t. So if you would have a single crystal of 20000 RF/t (which you cannot make yet) you also need two generator blocks.
+
+Finally the Generator Controller (14) is the device that can turn on/off the generator. It needs a redstone signal (like a lever) to do that.
+
+## Conclusion
+
+This is what you can do in the current stage of Deep Resonance. In the future there will be an enhancing process where you use the spent crystals and some catalyst material (diamonds, emeralds, redstone, gunpowder, netherstars, ...) to improve the RCL in various ways.
