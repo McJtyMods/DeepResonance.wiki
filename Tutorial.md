@@ -1,7 +1,7 @@
 In this tutorial I will go in detail over the entire process as presented in this screenshot:
 
 ![](http://i.imgur.com/bYo5W7h.png)
-(full screen link: http://i.imgur.com/bYo5W7h.png)
+(fullscreen link: http://i.imgur.com/bYo5W7h.png)
 
 The numbers used on the screenshot will also be mentioned in the tutorial below.
 
@@ -47,7 +47,7 @@ So when RCL goes through the valve we know that it will be RCL of 100% quality, 
 
 ## Crystalizer
 
-Finally the RCL needs to be formed into a crystal in the Crystalizer (10). The crystalizer needs a little bit of RF to work and it will take RCL out of the bottom tank (9). This takes a while but when it is done a freshly formed crystal will be waiting for you in the machine. In the setup above an item conduit makes sure that the new crystal will immediatelly be sent to the pedestal (11)
+Finally the RCL needs to be formed into a crystal in the Crystalizer (10). The crystalizer needs a little bit of RF to work and it will take RCL out of the bottom tank (9). This takes a while but when it is done a freshly formed crystal will be waiting for you in the machine. In the setup above an item conduit makes sure that the new crystal will immediatelly be sent to the pedestal (11). Note that with the setup above the resulting crystal will be able to generate about 1700 RF/t.
 
 ## Pedestal
 
