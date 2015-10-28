@@ -16,6 +16,10 @@ In addition to those three attributes a crystal also has a total amount of **pow
 
 RCL also has an additional attribute which is the **quality**. The quality of a liquid is a very important attribute that is determined at the very first stage when the liquid is first created (by the smelter). It is important to have this quality at 100% as otherwise all further stages of the RCL processing will be affected negatively. For example, it will not be possible to purify bad quality RCL as high and future (not implemented) enhancing processes will also not work as effecitvely.
 
+## Tanks
+
+First a general remark about the Deep Resonance tanks. In principle you can also store RCL in tanks from other mods as it is just a liquid. However, RCL has special attributes and only Deep Resonance tanks know how to mix two different RCL instances with different attributes (i.e. inserting 10% pure RCL into a tank containing just as much 20% pure RCL will result in 15% pure RCL). Also the Deep Resonance machines can only work directly with Deep Resonance tanks.
+
 ## The Smelter
 
 The smelter (2) is where it all starts. This machine needs a little bit of RF to melt resonating ore into RCL. In addition to RF this machine also needs a tank filled with lava below the smelter (1). It is important that the tank contains between 40 and 60% lava! Here is what happens depending on the amount of lava in the tank:
