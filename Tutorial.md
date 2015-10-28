@@ -1,15 +1,16 @@
 In this tutorial I will go in detail over the entire process as presented in this screenshot:
 
 ![](http://i.imgur.com/bYo5W7h.png)
+(full screen link: http://i.imgur.com/bYo5W7h.png)
 
 The numbers used on the screenshot will also be mentioned in the tutorial below.
 
 ## Introduction
 
 First a bit of information about the numbers. RCL (resonating crystal liquid) and crystals have three important attributes in common:
-1. Purity: this is how pure the crystal is. Purity has an effect on the total power and RF/t (see below) as well as how much radiation (pollution) will be generated when the crystal is generating power. It is very important to get purity as high as you can as this reduces radiation as well as increases power efficiency.
-2. Strength: this is a number between 0 and 100% and it indicates the total amount of RF that this crystal can produce (given optimal purity). A crystal with strength 100% (and purity 100%) would produce 500 million RF total.
-3. Efficiency: this is a number between 0 and 100% and it indicates how efficient the crystal is at producing that RF. In other words, this number corresponds to the RF/t. A crystal with 100% efficiency (and purity 100%) would produce 20000 RF/t.
+* Purity: this is how pure the crystal is. Purity has an effect on the total power and RF/t (see below) as well as how much radiation (pollution) will be generated when the crystal is generating power. It is very important to get purity as high as you can as this reduces radiation as well as increases power efficiency.
+* Strength: this is a number between 0 and 100% and it indicates the total amount of RF that this crystal can produce (given optimal purity). A crystal with strength 100% (and purity 100%) would produce 500 million RF total.
+* Efficiency: this is a number between 0 and 100% and it indicates how efficient the crystal is at producing that RF. In other words, this number corresponds to the RF/t. A crystal with 100% efficiency (and purity 100%) would produce 20000 RF/t.
 
 In addition to those three attributes a crystal also has a total amount of power that is left. A crystal that is freshly created will have 100% power. A depleted crystal will have 0% power.
 
