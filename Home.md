@@ -8,6 +8,7 @@ Deep Resonance is a mod about RF power generation. It allows for relatively easy
 ### Contents
 
 * [[Design document]]: how this mod will work. Thoughts and considerations.
+* [[Tutorial]]: A tutorial on how to get a 1700RF/tick crystal for the 1.0.0 version of this mod.
 * [[Modpack Policy|Deep Resonance Modpack Policy]]
 * [[Changelog|Deep Resonance Changelog]]
 * [[Todo|Deep Resonance Todo]]
