@@ -1,3 +1,8 @@
+### 1.0.1:
+* Started working on the lens but this is still WIP and not usable.
+* Elec332 fixed a bug where Deep Resonance failed to work on servers (placing tanks caused crashes).
+* Elec332 fixed a tank related bug that sometimes occurred when tanks were in unloaded chunks.
+
 ### 1.0.0:
 * Depends on McJtyLib 1.7.0
 * Fixed possible client syncing issues when DR was used in combination with RFTools
