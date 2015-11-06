@@ -1,6 +1,6 @@
 # Deep Resonance
 
-Deep Resonance is a mod about RF power generation. It allows for relatively easy early game power as well as highly advanced and complicated end game power suitable for powering lots of stuff. Version 0.3.0 of the mod is usable but still beta.
+Deep Resonance is a mod about RF power generation. It allows for relatively easy early game power as well as highly advanced and complicated end game power suitable for powering lots of stuff. In its current state (version 1.1.0) you can produce crystals that contain 1 billion RF and produce it at 20000 RF/tick. Note that this is a big task to setup though.
 
 ![](http://i.imgur.com/gyYcPzA.png)
 ![](http://i.imgur.com/fGcWrQR.png)
