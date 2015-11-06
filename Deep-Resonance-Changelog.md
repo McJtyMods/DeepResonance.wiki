@@ -1,3 +1,25 @@
+### 1.1.0:
+* Bug fixes on the tank. This means Deep Resonance now works properly on a server!
+* Doubled the maximum power a crystal will generate. So all your existing crystals will produce double power (same RF/t though)
+* Changed the purifier so it can also work if there is only a tank at the top or the bottom. In that setup it will purify the liquid in-place. This makes it much easier to create in-place purification setups (only need one tank instead of five).
+* You can now insert/remove liquids from a tank using a bucket or bottle. Does *not* work for RCL though as that liquid has special attributes.
+* Fixed the tank tooltips so that they again show the fluid contents of the tank while in your inventory.
+* WARNING: Known bug! Do not break a tank off a multi-block tank! That will get rid of a lot of the liquid!
+* Implemented a new laser and lens system. With this system you can infuse RCL to improve it beyond what the normal system can do. With some effort you might be able to get a crystal that can produce 20000 RF/tick and has a total of 1 billion RF in it. To do this you need spent (or unspent, but that's wasteful) crystals and some catalyst items. Insert both in the laser, give it power and a redstone signal and you're good to go. Some remarks:
+   * A correctly placed laser setup is like this: tank, lens, air, laser (pointing in the right direction)
+   * Note that the laser will not check if the block behind the lens is actually a tank and a tank that contains the right liquid (RCL). It will waste power and catalyst items if there is nothing useful after the lens! Be careful.
+   * The laser will infuse 500mB RCL at a time. So it takes out 500mB, infuse it with a catalyst item, and then it will inject the infused liquid back.
+   * There are various supported catalyst items (diamond, emerald, redstone, ender pearls, glowstone, gun powder, coal, blaze powder, ghast tears and nether stars). You can configure these in the config and even add other catalyst items. Some of these items also have negative effects so take care!
+   * Most catalysts have a cap. For example, with redstone you can only raise strength to 60%. If you want to go higher you need other materials. To get to 100% for strength and efficiency you will need ghast tears or nether stars.
+   * Some catalysts reduce purity. Nether star for example, reduces purity with 60%! Be careful with this as lowering the purity of the liquid to 0% will destroy 90% of it!
+   * Note that spent crystals with higher strength will be able to infuse more items (the blue bar in the laser GUI will raise higher)
+   * A tip: remember that the normal purifier system can purify up to 85%. So you can first purify to 85%, then infuse various things into the liquid (which might reduce purity a bit) then go back to 85% again with the normal purifier system and only then purify using the more expensive infusion process. Needs more machinery to set up but it saves on materials.
+* The laser and generator controller now implement the EnderIO interface so that they connect visibly to insulated redstone cables. You still have to set strong signal on the EnderIO cable to have it work though.
+* Added a creative only liquid injector to inject RCL into a tank (for testing purposes).
+* Added Chinese translation from VictiniX.
+
+
+
 ### 1.0.1:
 * Started working on the lens but this is still WIP and not usable.
 * Elec332 fixed a bug where Deep Resonance failed to work on servers (placing tanks caused crashes).
