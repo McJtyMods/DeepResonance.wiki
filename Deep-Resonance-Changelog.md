@@ -1,9 +1,10 @@
 ### 1.1.0:
-* Bug fixes on the tank. This means Deep Resonance now works properly on a server!
+* Bug fixes on the tank. This means Deep Resonance now works properly on a server! Elec332 also did major changes so there should no longer be any threading issues and other problems.
 * Doubled the maximum power a crystal will generate. So all your existing crystals will produce double power (same RF/t though)
 * Changed the purifier so it can also work if there is only a tank at the top or the bottom. In that setup it will purify the liquid in-place. This makes it much easier to create in-place purification setups (only need one tank instead of five).
 * You can now insert/remove liquids from a tank using a bucket or bottle. Does *not* work for RCL though as that liquid has special attributes.
-* Fixed the tank tooltips so that they again show the fluid contents of the tank while in your inventory.
+* The valve can now also make sure that the bottom tank has a certain amount of liquid in it
+* Fixed the tank tooltips so that they again show the fluid contents of the tank while in your inventory. They also do this with one digit precision now.
 * WARNING: Known bug! Do not break a tank off a multi-block tank! That will get rid of a lot of the liquid!
 * Implemented a new laser and lens system. With this system you can infuse RCL to improve it beyond what the normal system can do. With some effort you might be able to get a crystal that can produce 20000 RF/tick and has a total of 1 billion RF in it. To do this you need spent (or unspent, but that's wasteful) crystals and some catalyst items. Insert both in the laser, give it power and a redstone signal and you're good to go:
    * A correctly placed laser setup is like this: tank, lens, air, laser (pointing in the right direction)
