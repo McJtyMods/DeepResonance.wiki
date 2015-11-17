@@ -9,7 +9,7 @@ The numbers used on the screenshot will also be mentioned in the tutorial below.
 
 First a bit of information about the numbers. **RCL** (**resonating crystal liquid**) and crystals have three important attributes in common:
 * **Purity**: this is how pure the crystal is. Purity has an effect on the total power and RF/t (see below) as well as how much radiation (pollution) will be generated when the crystal is generating power. It is very important to get purity as high as you can as this reduces radiation as well as increases power efficiency.
-* **Strength**: this is a number between 0 and 100% and it indicates the total amount of RF that this crystal can produce (given optimal purity). A crystal with strength 100% (and purity 100%) would produce 500 million RF total.
+* **Strength**: this is a number between 0 and 100% and it indicates the total amount of RF that this crystal can produce (given optimal purity). A crystal with strength 100% (and purity 100%) would produce 1 billion RF total.
 * **Efficiency**: this is a number between 0 and 100% and it indicates how efficient the crystal is at producing that RF. In other words, this number corresponds to the RF/t. A crystal with 100% efficiency (and purity 100%) would produce 20000 RF/t.
 
 In addition to those three attributes a crystal also has a total amount of **power** that is left. A crystal that is freshly created will have 100% power. A depleted crystal will have 0% power.
@@ -61,10 +61,10 @@ Note! Keep the spent crystals. These will become important later!
 
 ## Generator
 
-The Energy Collector (12) will collect energy from all nearby crystals. This is visualized as a strong beam of light (laser) connecting every crystal with the collector. The Energy Collector needs to be placed on top of a Generator (13). One generator block can handle up to two crystals and can handle maximum 10000 RF/t. So if you would have a single crystal of 20000 RF/t (which you cannot make yet) you also need two generator blocks.
+The Energy Collector (12) will collect energy from all nearby crystals. This is visualized as a strong beam of light (laser) connecting every crystal with the collector. The Energy Collector needs to be placed on top of a Generator (13). One generator block can handle up to two crystals and can handle maximum 10000 RF/t. So if you would have a single crystal of 20000 RF/t you also need two generator blocks.
 
 Finally the Generator Controller (14) is the device that can turn on/off the generator. It needs a redstone signal (like a lever) to do that.
 
 ## Conclusion
 
-This is what you can do in the current stage of Deep Resonance. In the future there will be an enhancing process where you use the spent crystals and some catalyst material (diamonds, emeralds, redstone, gunpowder, netherstars, ...) to improve the RCL in various ways.
+To generate crystals with more power you need to use the laser/lens system. This will be covered in future tutorials.
