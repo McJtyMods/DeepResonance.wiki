@@ -1,3 +1,11 @@
+### 1.1.1:
+* New resonating plate block (made out of 9 resonating plates). This block also randomly gives radiation when it has a redstone signal (can be configured)
+* Armor model from SkullyGamingMC. Not perfect yet but it is a step forward.
+* Fixed the chestpiece recipe. It was upside down
+* The laser cap calculation didn't work with the result that it was possible to use various catalysts beyond their intended usage (i.e. more then 60% power for redstone).
+* The purifier would keep on purifying and consuming filter items even when not needed. This has now been modified so that the consumption rate of the filter material depends on how much was actually filtered. If the filter could do 25% then 100% of filter material will be consumed. Otherwise it will be less.
+* In addition the filter will no longer lower purity if the purity already happens to be above 85%
+
 ### 1.1.0:
 * Bug fixes on the tank. This means Deep Resonance now works properly on a server! Elec332 also did major changes so there should no longer be any threading issues and other problems.
 * Doubled the maximum power a crystal will generate. So all your existing crystals will produce double power (same RF/t though)
