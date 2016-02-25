@@ -1,4 +1,4 @@
-This page is about the Deep Resonance power generation mod for Minecraft 1.7.10. For now this mod doesn't exist yet so you cannot find real documentation here currently.
+This page is about the Deep Resonance power generation mod for Minecraft 1.7.10 and 1.8.9.
 
 ## Current plans
 
