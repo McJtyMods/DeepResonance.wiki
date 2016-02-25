@@ -45,6 +45,8 @@ The crystals are dangerous. Protect them from explosions (creeper or whatever) b
 
 Crystals have the same attributes as RCL (the liquid) except that strength is directly translated to power. A freshly generated crystal starts at a power level equal to the full strength. This will go down as the energy is generated out of the crystal.
 
+When all power is extracted out of a crystal it will turn white and become a depleted crystal. Don't throw these away! They are very useful for the laser.
+
 ### Smelter
 
 The smelter needs two tanks. One filled with lava below it and another one filled with RCL above it. It will melt the Resonating Crystal Ore and insert the produced RCL in the tank above it. This smelter gives the best result if the lava tank is exactly filled at 50%:
@@ -63,6 +65,8 @@ The filter is an optional machine that purifies RCL. Note that it can never puri
 ### Laser and lens
 
 The laser and lens can be used to improve the quality of your liquid even further. This is the only way that you will be able to get the purity of the liquid to 100%. To work this machine needs RF, depleted (or not but that's wasteful) crystals and some kind of catalyst (diamond, enderpearls, glowstone, redstone, ...). It will only start infusing when you apply a redstone signal. If you insert a catalyst the GUI will show you what the improvement will do. Warning! Some catalyst items reduce purity. Never let the purity drop to zero or a lot of the liquid will be destroyed! A good laser setup is to have a smelter -> purifier (to 85%) -> laser to influence strength and/or efficiency -> purifier (to get back to 85%) -> laser to get purity to 100%.
+
+Note that for the laser to work correctly you need: tank, lens, air, laser. Any other configuration will not work. Also be careful! The laser does not know what the effect will be on the liquid. It will just beam energy to the tank and it will do that even if the end result is not useful or if it would destroy the liquid (if purity drops below 0%).
 
 ### Crystallizer
 
