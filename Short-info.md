@@ -84,7 +84,10 @@ Here is a table of all the current supported catalysts and their effects:
 * Coal: purity -1% (min 0%), strength -10% (min 0%)
 * Prismarine shard: strength +3% (max 30%), efficiency +3% (max 30%)
 * Prismarine crystal: strength +4% (max 35%), efficiency +4% (max 35%)
-
+* Nether Wart: purity -3% (min 0%), strength +2% (max 40%), efficiency -2% (min 1%)
+* Gold ingot: strength -1% (min 0%), efficiency +1% (max 30%)
+* Iron ingot: strength -2% (min 0%), efficiency +1% (max 20%)
+* Snowball: purity +1% (max 30%), efficiency +1% (max 40%)
 
 
 ### Crystallizer
