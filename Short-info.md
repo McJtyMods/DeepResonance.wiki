@@ -68,6 +68,25 @@ The laser and lens can be used to improve the quality of your liquid even furthe
 
 Note that for the laser to work correctly you need: tank, lens, air, laser. Any other configuration will not work. Also be careful! The laser does not know what the effect will be on the liquid. It will just beam energy to the tank and it will do that even if the end result is not useful or if it would destroy the liquid (if purity drops below 0%).
 
+Here is a table of all the current supported catalysts and their effects:
+
+* Diamond: purity +5% (max 100%)
+* Emerald: purity +8% (max 100%)
+* Ender pearl: purity +2% (max 100%)
+* Redstone: purity -1% (min 0%), strength +5% (max 60%)
+* Gunpowder: purity -5% (min 0%), strength +8% (max 70%), efficiency +4% (max 60%)
+* Glowstone dust: purity -2% (min 0%), strength +6% (max 50%), efficiency +3% (max 50%)
+* Blaze powder: purity -6% (min 0%), strength +5% (max 70%), efficiency +5% (max 70%)
+* Quartz: purity -1% (min 0%), efficiency +7% (max 80%)
+* Netherstar: purity -60% (min 0%), strength +90% (max 100%), efficiency +90% (max 100%)
+* Ghast tear: purity -20% (min 0%), strength +25% (max 100%), efficiency +15% (max 100%)
+* Slimeball: efficiency -10% (min 1%)
+* Coal: purity -1% (min 0%), strength -10% (min 0%)
+* Prismarine shard: strength +3% (max 30%), efficiency +3% (max 30%)
+* Prismarine crystal: strength +4% (max 35%), efficiency +4% (max 35%)
+
+
+
 ### Crystallizer
 
 The crystallizer is a machine that takes RF and RCL and slowly crystallize it into the final end product: a crystal. This machine needs a tank below it and will produce the crystals inside it which will be put in the internal slot once ready.
