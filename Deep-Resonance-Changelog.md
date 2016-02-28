@@ -1,3 +1,10 @@
+### 1.1.4beta4 (for Minecraft 1.8.9):
+* Radiation is now calculated based on the middle position of the player instead of the feet. That way blocking radiation works much better for standing behind a shielded wall which starts exactly at the feet of the player
+* The radiation suit is back but looks crap!
+* Crystals are now more friendly to rabbits and chickens
+* The lens no longer hurts the player
+* Updated Chinese translation (VictiniX)
+
 ### 1.1.3:
 * Elec332 fixed possible crash when removing a tank and quickly afterwards placing another tile (this could happen without the player doing it with the railcraft hidden block).
 * Fixed a bug where the purifier would destroy RCL if there was nothing to purify (i.e. purity was already maximum).
