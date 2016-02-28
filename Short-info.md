@@ -88,7 +88,7 @@ Here is a table of all the current supported catalysts and their effects:
 * Gold ingot: strength -1% (min 0%), efficiency +1% (max 30%)
 * Iron ingot: strength -2% (min 0%), efficiency +1% (max 20%)
 * Snowball: purity +1% (max 30%), efficiency +1% (max 40%)
-
+* Lapis Lazuli: purity +3% (max 90%), efficiency -1% (min 1%)
 
 ### Crystallizer
 
