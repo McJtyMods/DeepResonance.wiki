@@ -1,3 +1,7 @@
+### 1.1.4beta5 (MC 1.8.9):
+* Fixed a world breaking bug when the pedestal places crystals while the generator is running
+* Fixed a bug where the laser would not remember how much energy it had stored
+
 ### 1.1.4beta4 (for Minecraft 1.8.9):
 * Radiation is now calculated based on the middle position of the player instead of the feet. That way blocking radiation works much better for standing behind a shielded wall which starts exactly at the feet of the player
 * The radiation suit is back but looks crap!
