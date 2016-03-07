@@ -1,3 +1,14 @@
+### 1.1.4beta11 (MC1.8.9):
+* Needs latest ElecCore (version 240)
+* Doubled natural crystal spawn rate. They were a bit too rare
+* Decreased the rate with which 'liquified crystal' is consumed by the laser
+* Made the purity setting in the valve set to 84 by default so that it doesn't accidentally let RCL through after initial placement
+* Made it so that very low levels of radiation have no effect anymore. Previously even a value of 1 radiation would alreasy cause hunger. That way the suit can actually nullify radiation and the shielding is more useful too
+* Elec332 and me fixed some very serious tank issues that could come up if you used multi-block tanks. The contents/max contents would very often be wrong depending on circumstances
+
+### 1.1.4beta7 (MC1.8.9):
+* Fixed unneeded dependency on RFTools
+
 ### 1.1.4beta5 (MC 1.8.9):
 * Fixed a world breaking bug when the pedestal places crystals while the generator is running
 * Fixed a bug where the laser would not remember how much energy it had stored
