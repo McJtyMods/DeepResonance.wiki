@@ -1,3 +1,7 @@
+### 1.1.4beta12 (MC1.8.9):
+* New RCL Screen module if RFTools is present (to show RCL stats on an RFTools screen)
+* Fixed unlocalized names so that they don't clash with some other mods (Thaumcraft in this case)
+
 ### 1.1.4beta11 (MC1.8.9):
 * Needs latest ElecCore (version 240)
 * Doubled natural crystal spawn rate. They were a bit too rare
