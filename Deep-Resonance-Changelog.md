@@ -1,3 +1,6 @@
+### 1.1.4beta18 (MC1.9.0):
+* First port of Deep Resonance to 1.9!
+
 ### 1.1.4beta17 (MC1.8.9):
 * The purifier will now only extract the liquid (200mb) from the tank when it actually does the operation as opposed to taking it out immediatelly, then waiting, and then purifying. This prevents the problem that the tank seems to contain 200mb less then it should be and also prevents possible liquid loss when breaking the purifier.
 * Changed the purifier to purify to slightly above 85% to cope with rounding errors. That way you can now set the valve to 85% to extract the liquid once the purifier is done with it.
