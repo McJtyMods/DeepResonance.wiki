@@ -1,3 +1,9 @@
+### 1.1.4beta19 (MC1.8.9 and MC1.9.0):
+* Needs new McJtyLib (beta10)
+* Better chunkloading test (more robust)
+* Fixed a possible crash bug when spawning crystals. Sometimes this could cause a crash during worlgen
+* canitzp added a more generic system against Radiation (for other mods)
+
 ### 1.1.4beta18 (MC1.9.0):
 * First port of Deep Resonance to 1.9!
 
