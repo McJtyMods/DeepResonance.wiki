@@ -1,3 +1,6 @@
+### 1.1.4beta20 (MC1.9.0):
+* Fixed a server side crash when the pedestal would place or break a crystal
+
 ### 1.1.4beta19 (MC1.8.9 and MC1.9.0):
 * Needs new McJtyLib (beta10)
 * Better chunkloading test (more robust)
