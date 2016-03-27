@@ -1,4 +1,7 @@
-### 1.1.4beta20 (MC1.9.1):
+### 1.1.4beta22 (MC1.8.9 and MC1.9.1):
+* Fixed a crash bug with the radiation suit
+
+### 1.1.4beta21 (MC1.9.1):
 * Fixes compatibility with latest forge (Warning! ElecCore needs to update too)
 
 ### 1.1.4beta20 (MC1.9.0):
