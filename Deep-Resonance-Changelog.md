@@ -1,3 +1,6 @@
+### 1.1.4beta20 (MC1.9.1):
+* Fixes compatibility with latest forge (Warning! ElecCore needs to update too)
+
 ### 1.1.4beta20 (MC1.9.0):
 * Fixed a server side crash when the pedestal would place or break a crystal
 
