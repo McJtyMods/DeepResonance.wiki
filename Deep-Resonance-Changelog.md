@@ -2,6 +2,9 @@
 * Fixes for latest McJtyLib (beta12)
 * Fixed a problem with many DR machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
 
+### 1.1.4beta23 (MC1.8.9):
+* Fixed a problem with many DR machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
+
 ### 1.1.4beta22 (MC1.8.9 and MC1.9.0):
 * Fixed a crash bug with the radiation suit
 
