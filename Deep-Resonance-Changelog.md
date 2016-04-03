@@ -1,3 +1,6 @@
+### 1.1.4beta24 (MC1.9.0):
+* Fixes for latest Forge. WARNING! Requires a new version of ElecCore that doesn't exist yet!
+
 ### 1.1.4beta23 (MC1.9.0):
 * Fixes for latest McJtyLib (beta12)
 * Fixed a problem with many DR machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
