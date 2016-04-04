@@ -1,3 +1,6 @@
+### 1.1.4beta25 (MC1.9.0):
+* More fixes for latest forge. Should work now.
+
 ### 1.1.4beta24 (MC1.9.0):
 * Fixes for latest Forge. WARNING! Requires a new version of ElecCore that doesn't exist yet!
 
