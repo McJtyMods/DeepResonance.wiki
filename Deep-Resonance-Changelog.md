@@ -1,3 +1,7 @@
+### 1.1.4beta26 (MC1.9.0):
+* Depends on latest McJtyLib to fix tooltips.
+* Fixed the radiation monitor item.
+
 ### 1.1.4beta25 (MC1.9.0):
 * More fixes for latest forge. Should work now.
 
