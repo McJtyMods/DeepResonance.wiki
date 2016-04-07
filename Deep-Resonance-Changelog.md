@@ -1,3 +1,7 @@
+### 1.1.4beta27 (MC1.9.0):
+* Depends on latest McJtyLib (beta14) to get WAILA support back
+* Fixed a bug in the pedestal where it would not accept items properly
+
 ### 1.1.4beta26 (MC1.9.0):
 * Depends on latest McJtyLib to fix tooltips.
 * Fixed the radiation monitor item.
