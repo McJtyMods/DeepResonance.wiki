@@ -1,3 +1,9 @@
+### 1.1.4beta28 (MC1.9.0):
+* Updates and fixes for latest forge (1865)
+* Elec332: Tank "mode" overlay was not displayed until block update
+* Elec332: When in creative, make tanks with fluid in them unbreakable or drop themselves when broken
+* Elec332: Properly ported sounds
+
 ### 1.1.4beta27 (MC1.9.0):
 * Depends on latest McJtyLib (beta14) to get WAILA support back
 * Fixed a bug in the pedestal where it would not accept items properly
