@@ -1,3 +1,6 @@
+### 1.1.4beta29 (MC1.9.0):
+* VictinX fixed a crash bug with Deep Resonance when the generator fires up
+
 ### 1.1.4beta28 (MC1.9.0):
 * Updates and fixes for latest forge (1865)
 * Elec332: Tank "mode" overlay was not displayed until block update
