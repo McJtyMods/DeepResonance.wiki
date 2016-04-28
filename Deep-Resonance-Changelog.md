@@ -1,3 +1,6 @@
+### 1.1.4beta30 (MC1.9.0):
+* Fixes for latest RFTools screen API changes.
+
 ### 1.1.4beta29 (MC1.9.0):
 * VictinX fixed a crash bug with Deep Resonance when the generator fires up
 
