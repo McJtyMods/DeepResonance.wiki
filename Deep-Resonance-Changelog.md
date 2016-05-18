@@ -1,3 +1,6 @@
+### 1.1.4beta31 (MC1.9.0):
+* Support for The One Probe (http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe)
+
 ### 1.1.4beta30 (MC1.9.0):
 * Fixes for latest RFTools screen API changes.
 
