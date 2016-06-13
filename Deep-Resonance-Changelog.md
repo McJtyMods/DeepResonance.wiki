@@ -1,3 +1,7 @@
+### 1.2.0beta33 (MC1.9.4):
+* Deep Resonance has been ported to McJtyLib 1.9.0 which brings many cleanups and changes. So don't forget to upgrade to that version!
+* Trying to get the radiation suit model better. Almost there...
+
 ### 1.1.4beta32 (MC1.9.0):
 * Support for The One Probe (http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe)
 
