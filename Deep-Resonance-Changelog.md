@@ -1,3 +1,6 @@
+### 1.2.0beta34 (MC1.9.4):
+* Fixes RF/t for crystals for The One Probe in some situations.
+
 ### 1.2.0beta33 (MC1.9.4):
 * Deep Resonance has been ported to McJtyLib 1.9.0 which brings many cleanups and changes. So don't forget to upgrade to that version!
 * Trying to get the radiation suit model better. Almost there...
