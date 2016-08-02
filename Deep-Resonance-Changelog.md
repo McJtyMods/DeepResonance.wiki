@@ -1,3 +1,9 @@
+### 1.2.0beta36 (MC1.10.2):
+* Fix a bug where breaking a glowing crystal might not reset the glowing state
+* Cleaned up tank code and possibly fixed some syncing bugs. Also removed the unused duct code
+* Increased default chances of resonating ore spawn from 3 to 5
+* Martin Zeller added full Open Computers integration to Deep Resonance! There are drivers available for all Deep Resonance machines
+
 ### 1.2.0beta35 (MC1.9.4):
 * The valve now has redstone mode support
 * The valve now defaults to 100/100/100% to make sure that after placement it doesn't send liquid down immediatelly
