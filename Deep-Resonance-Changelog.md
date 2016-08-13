@@ -1,3 +1,6 @@
+### 1.2.1beta37 (MC1.10.2):
+* Elec332 totally rewrote the tank system. This should make it more stable and avoid the spam issues that was common with many people. This does require the latest ElecCore.
+
 ### 1.2.0beta36 (MC1.10.2):
 * Fix a bug where breaking a glowing crystal might not reset the glowing state
 * Cleaned up tank code and possibly fixed some syncing bugs. Also removed the unused duct code
