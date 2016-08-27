@@ -1,3 +1,8 @@
+### 1.2.2 (MC1.10.2):
+* Fixed the energy collector, resonating crystal and laser renderers to correctly restore GL state. This should fix lighting issues with EnderIO tanks
+* Fixed a crash in the Open Computers driver for the tank
+* Small fix to the pedestal
+
 ### 1.2.1beta38 (MC1.10.2):
 * Elec332 fixed excessive spam.
 
