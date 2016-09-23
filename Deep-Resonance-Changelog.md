@@ -1,3 +1,9 @@
+### 1.2.4 (MC1.10.2):
+* Integration with RFTools Control. Deep Resonance adds 4 opcodes to measure RCL liquid stats
+
+### 1.2.3 (MC1.10.2):
+* Support for Forge Energy Units
+
 ### 1.2.2 (MC1.10.2):
 * Fixed the energy collector, resonating crystal and laser renderers to correctly restore GL state. This should fix lighting issues with EnderIO tanks
 * Fixed a crash in the Open Computers driver for the tank
