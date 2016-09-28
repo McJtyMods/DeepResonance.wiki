@@ -1,3 +1,14 @@
+### 1.2.7 (MC1.10.2):
+* Fixed a problem with the deep resonance crystals that made them impossible to extract out of rftools storage scanner
+* Fixed a problem where client-side the tank would toggle input mode when right clicked with a bucket
+* Removed unneeded pushAttrib/popAttrib calls
+
+### 1.2.6 (MC1.10.2):
+* API RFTools Control update
+
+### 1.2.5 (MC1.10.2):
+* New API for RFTools Control
+
 ### 1.2.4 (MC1.10.2):
 * Integration with RFTools Control. Deep Resonance adds 4 opcodes to measure RCL liquid stats
 
