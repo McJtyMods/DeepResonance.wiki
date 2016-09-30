@@ -1,4 +1,9 @@
-### 1.2.7 (MC1.10.2):
+### 1.2.8:
+* Added JEI integration for the laser, the smelter and the purifier. Using that you can see what these three machines do on the liquid as well as which stats do what for the laser and so on.
+* The rclPerCatalyst config was accidentally ignored
+* Added dimensional shards (if rftools is present) to the table of laser infusing materials
+
+### 1.2.7:
 * Fixed a problem with the deep resonance crystals that made them impossible to extract out of rftools storage scanner
 * Fixed a problem where client-side the tank would toggle input mode when right clicked with a bucket
 * Removed unneeded pushAttrib/popAttrib calls
