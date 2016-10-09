@@ -1,3 +1,9 @@
+### 1.2.9:
+* Update to new ElecCore (which is required!)
+* Increased the range of the screen radiation module to 256,256,256 instead of 64,64,64
+* No longer show liquid amount in The One Probe tooltip as TOP does this on its own now in the latest version
+* Fixed a potential liquid loss issue in combination with fluid pipes (like pressurized fluid pipes from EnderIO)
+
 ### 1.2.8:
 * Added JEI integration for the laser, the smelter and the purifier. Using that you can see what these three machines do on the liquid as well as which stats do what for the laser and so on.
 * The rclPerCatalyst config was accidentally ignored
